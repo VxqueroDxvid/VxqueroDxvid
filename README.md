@@ -1,16 +1,25 @@
-## Hi there 👋
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
 
-<!--
-**VxqueroDxvid/VxqueroDxvid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+class SoftwareEngineer {
+public:
+    string name, role;
+    vector<string> languagesSpoken;
 
-Here are some ideas to get you started:
+    SoftwareEngineer(const string& n, const string& r, const vector<string>& lang)
+        : name(n), role(r), languagesSpoken(lang) {}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    void sayHi() const {
+        cout << "Hi, I am " << name << ". " << role << "\n";
+    }
+};
+
+int main() {
+    SoftwareEngineer david("David Vaquero Duran", "Curious Engineer", {"es_ES", "en_UK", "fr_FR"});
+
+    david.sayHi();
+
+    return 0;
+}
